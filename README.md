@@ -26,6 +26,18 @@ Mobil ve PC platformları için Unity (C#) ve Unreal Engine (C++) ile oyun geli�
 
 ## 🚀 Featured Projects
 
+### 🥙 KokoSimm (Private Team Project)
+
+A restaurant management simulation game developed in Unity and C# as a team project.
+
+**My Contributions**
+- Gameplay programming
+- UI systems
+- Customer interaction mechanics
+- Bug fixing & optimization
+
+> Source code is private because the project is being developed collaboratively.
+
 <!--
 **TitaNs17/TitaNs17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
