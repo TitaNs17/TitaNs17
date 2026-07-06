@@ -24,13 +24,7 @@ Mobil ve PC platformları için Unity (C#) ve Unreal Engine (C++) ile oyun geli�
 
 ---
 
-## 📊 Github Stats
-
-![](https://github-readme-stats.vercel.app/api?username=TitanS17&show_icons=true&theme=tokyonight)
-
-![](https://github-readme-streak-stats.herokuapp.com/?user=TitanS17&theme=tokyonight)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=TitanS17&layout=compact&theme=tokyonight)
+## 🚀 Featured Projects
 
 <!--
 **TitaNs17/TitaNs17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
